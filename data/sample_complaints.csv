@@ -1,0 +1,121 @@
+name,email,city,place_type,place_name,location,description,affected_people,created_at
+Demo Reporter 001,demo001@example.org,Islamabad,University,NUST H-12,Block B,Water leakage near Block B; pipe burst has affected 5 residents for 2 days.,5,2026-08-24T08:00:00+00:00
+Demo Reporter 002,demo002@example.org,Islamabad,University,NUST H-12,Block B,No water supply in Block B since yesterday; families cannot use the taps.,1,2026-08-23T09:00:00+00:00
+Demo Reporter 003,demo003@example.org,Islamabad,Hospital,NUST H-12,Block B,Power outage and sparking wire reported outside Block B for 4 days.,2,2026-08-22T10:00:00+00:00
+Demo Reporter 004,demo004@example.org,Sialkot,Office,Central Area,Sector 7,Emergency gas smell and fire danger in laboratory near Sector 7; immediate inspection required for 3 students.,3,2026-08-21T11:00:00+00:00
+Demo Reporter 005,demo005@example.org,Islamabad,Public Area,NUST H-12,Block B,Garbage collection has stopped near Block B; waste is creating a bad smell.,49,2026-08-20T12:00:00+00:00
+Demo Reporter 006,demo006@example.org,Islamabad,Housing Society,NUST H-12,Block B,Broken gate and unsafe access reported at Block B; residents request a guard.,5,2026-08-19T13:00:00+00:00
+Demo Reporter 007,demo007@example.org,Gujranwala,University,Central Area,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,6,2026-08-24T14:00:00+00:00
+Demo Reporter 008,demo008@example.org,Islamabad,University,NUST H-12,Block B,Internet outage and network down across Block B; online services are unavailable.,7,2026-08-23T15:00:00+00:00
+Demo Reporter 009,demo009@example.org,Islamabad,Office,NUST H-12,Block B,Medicine shortage reported at Block B; patients are waiting for essential supplies.,23,2026-08-22T16:00:00+00:00
+Demo Reporter 010,demo010@example.org,Quetta,Public Area,Central Area,Sector 7,Emergency gas smell and fire danger in laboratory near Sector 7; immediate inspection required for 1 students.,1,2026-08-21T08:00:00+00:00
+Demo Reporter 011,demo011@example.org,Islamabad,Housing Society,NUST H-12,Block B,Smoke pollution and dust observed near Block B; air quality is uncomfortable.,2,2026-08-20T09:00:00+00:00
+Demo Reporter 012,demo012@example.org,Islamabad,University,NUST H-12,Block B,Lift stuck in the building at Block B; maintenance team assistance is needed.,3,2026-08-19T10:00:00+00:00
+Demo Reporter 013,demo013@example.org,Multan,Hospital,Central Area,Block B,Water leakage near Block B; pipe burst has affected 67 residents for 14 days.,67,2026-08-24T11:00:00+00:00
+Demo Reporter 014,demo014@example.org,Islamabad,Office,NUST H-12,Block B,No water supply in Block B since yesterday; families cannot use the taps.,5,2026-08-23T12:00:00+00:00
+Demo Reporter 015,demo015@example.org,Islamabad,University,NUST H-12,Block B,Power outage and sparking wire reported outside Block B for 16 days.,6,2026-08-22T13:00:00+00:00
+Demo Reporter 016,demo016@example.org,Peshawar,Housing Society,University Town,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,7,2026-08-21T14:00:00+00:00
+Demo Reporter 017,demo017@example.org,Islamabad,University,NUST H-12,Block B,Garbage collection has stopped near Block B; waste is creating a bad smell.,41,2026-08-20T15:00:00+00:00
+Demo Reporter 018,demo018@example.org,Islamabad,Hospital,NUST H-12,Block B,"Water leakage and pipe burst near Block B; road flooded and water entering the building for 4 days, affecting 45 residents.",1,2026-08-19T16:00:00+00:00
+Demo Reporter 019,demo019@example.org,Faisalabad,Office,Central Area,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,2,2026-08-24T08:00:00+00:00
+Demo Reporter 020,demo020@example.org,Islamabad,Public Area,NUST H-12,Block B,Internet outage and network down across Block B; online services are unavailable.,3,2026-08-23T09:00:00+00:00
+Demo Reporter 021,demo021@example.org,Islamabad,Housing Society,NUST H-12,Block B,Medicine shortage reported at Block B; patients are waiting for essential supplies.,15,2026-08-22T10:00:00+00:00
+Demo Reporter 022,demo022@example.org,Karachi,University,Gulshan-e-Iqbal,Sector 7,Classroom damage at Sector 7 is affecting 5 students and teachers.,5,2026-08-21T11:00:00+00:00
+Demo Reporter 023,demo023@example.org,Islamabad,Hospital,NUST H-12,Block B,Smoke pollution and dust observed near Block B; air quality is uncomfortable.,6,2026-08-20T12:00:00+00:00
+Demo Reporter 024,demo024@example.org,Islamabad,Office,NUST H-12,Block B,Lift stuck in the building at Block B; maintenance team assistance is needed.,7,2026-08-19T13:00:00+00:00
+Demo Reporter 025,demo025@example.org,Lahore,Public Area,Johar Town,Block B,Water leakage near Block B; pipe burst has affected 59 residents for 10 days.,59,2026-08-24T14:00:00+00:00
+Demo Reporter 026,demo026@example.org,Islamabad,Housing Society,NUST H-12,Block B,No water supply in Block B since yesterday; families cannot use the taps.,1,2026-08-23T15:00:00+00:00
+Demo Reporter 027,demo027@example.org,Islamabad,University,NUST H-12,Block B,Power outage and sparking wire reported outside Block B for 12 days.,2,2026-08-22T16:00:00+00:00
+Demo Reporter 028,demo028@example.org,Rawalpindi,Hospital,Bahria Town,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,3,2026-08-21T08:00:00+00:00
+Demo Reporter 029,demo029@example.org,Islamabad,University,NUST H-12,Block B,Garbage collection has stopped near Block B; waste is creating a bad smell.,33,2026-08-20T09:00:00+00:00
+Demo Reporter 030,demo030@example.org,Islamabad,Public Area,NUST H-12,Block B,Broken gate and unsafe access reported at Block B; residents request a guard.,5,2026-08-19T10:00:00+00:00
+Demo Reporter 031,demo031@example.org,Islamabad,Housing Society,NUST H-12,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,6,2026-08-24T11:00:00+00:00
+Demo Reporter 032,demo032@example.org,Islamabad,University,NUST H-12,Block B,"Water leakage and pipe burst near Block B; road flooded and water entering the building for 4 days, affecting 45 residents.",7,2026-08-23T12:00:00+00:00
+Demo Reporter 033,demo033@example.org,Multan,Hospital,Central Area,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,7,2026-08-24T13:00:00+00:00
+Demo Reporter 034,demo034@example.org,Sialkot,Office,Central Area,Sector 7,Classroom damage at Sector 7 is affecting 1 students and teachers.,1,2026-08-17T14:00:00+00:00
+Demo Reporter 035,demo035@example.org,Lahore,Public Area,Johar Town,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,2,2026-08-10T15:00:00+00:00
+Demo Reporter 036,demo036@example.org,Peshawar,University,University Town,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,3,2026-08-03T16:00:00+00:00
+Demo Reporter 037,demo037@example.org,Gujranwala,University,Central Area,Block B,Water leakage near Block B; pipe burst has affected 51 residents for 6 days.,51,2026-07-27T08:00:00+00:00
+Demo Reporter 038,demo038@example.org,Rawalpindi,Hospital,Bahria Town,Main Road,No water supply in Main Road since yesterday; families cannot use the taps.,5,2026-08-21T09:00:00+00:00
+Demo Reporter 039,demo039@example.org,Faisalabad,Office,Central Area,Gate 2,Power outage and sparking wire reported outside Gate 2 for 8 days.,6,2026-08-14T10:00:00+00:00
+Demo Reporter 040,demo040@example.org,Quetta,Public Area,Central Area,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,7,2026-08-07T11:00:00+00:00
+Demo Reporter 041,demo041@example.org,Islamabad,Housing Society,NUST H-12,Civic Centre,Garbage collection has stopped near Civic Centre; waste is creating a bad smell.,25,2026-07-31T12:00:00+00:00
+Demo Reporter 042,demo042@example.org,Karachi,University,Gulshan-e-Iqbal,Campus East,Broken gate and unsafe access reported at Campus East; residents request a guard.,1,2026-07-24T13:00:00+00:00
+Demo Reporter 043,demo043@example.org,Multan,University,Central Area,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,2,2026-08-18T14:00:00+00:00
+Demo Reporter 044,demo044@example.org,Sialkot,Office,Central Area,Main Road,Internet outage and network down across Main Road; online services are unavailable.,3,2026-08-11T15:00:00+00:00
+Demo Reporter 045,demo045@example.org,Lahore,Public Area,Johar Town,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,69,2026-08-04T16:00:00+00:00
+Demo Reporter 046,demo046@example.org,Peshawar,Housing Society,University Town,Sector 7,Classroom damage at Sector 7 is affecting 5 students and teachers.,5,2026-07-28T08:00:00+00:00
+Demo Reporter 047,demo047@example.org,Gujranwala,University,Central Area,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,6,2026-08-22T09:00:00+00:00
+Demo Reporter 048,demo048@example.org,Rawalpindi,Hospital,Bahria Town,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,7,2026-08-15T10:00:00+00:00
+Demo Reporter 049,demo049@example.org,Faisalabad,Office,Central Area,Block B,Water leakage near Block B; pipe burst has affected 43 residents for 2 days.,43,2026-08-08T11:00:00+00:00
+Demo Reporter 050,demo050@example.org,Quetta,University,Central Area,Main Road,No water supply in Main Road since yesterday; families cannot use the taps.,1,2026-08-01T12:00:00+00:00
+Demo Reporter 051,demo051@example.org,Islamabad,Housing Society,NUST H-12,Gate 2,Power outage and sparking wire reported outside Gate 2 for 4 days.,2,2026-07-25T13:00:00+00:00
+Demo Reporter 052,demo052@example.org,Karachi,University,Gulshan-e-Iqbal,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,3,2026-08-19T14:00:00+00:00
+Demo Reporter 053,demo053@example.org,Multan,Hospital,Central Area,Civic Centre,Garbage collection has stopped near Civic Centre; waste is creating a bad smell.,17,2026-08-12T15:00:00+00:00
+Demo Reporter 054,demo054@example.org,Sialkot,Office,Central Area,Campus East,Broken gate and unsafe access reported at Campus East; residents request a guard.,5,2026-08-05T16:00:00+00:00
+Demo Reporter 055,demo055@example.org,Lahore,Public Area,Johar Town,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,6,2026-07-29T08:00:00+00:00
+Demo Reporter 056,demo056@example.org,Peshawar,Housing Society,University Town,Main Road,Internet outage and network down across Main Road; online services are unavailable.,7,2026-08-23T09:00:00+00:00
+Demo Reporter 057,demo057@example.org,Gujranwala,University,Central Area,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,61,2026-08-16T10:00:00+00:00
+Demo Reporter 058,demo058@example.org,Rawalpindi,Hospital,Bahria Town,Sector 7,Classroom damage at Sector 7 is affecting 1 students and teachers.,1,2026-08-09T11:00:00+00:00
+Demo Reporter 059,demo059@example.org,Faisalabad,Office,Central Area,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,2,2026-08-02T12:00:00+00:00
+Demo Reporter 060,demo060@example.org,Quetta,Public Area,Central Area,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,3,2026-07-26T13:00:00+00:00
+Demo Reporter 061,demo061@example.org,Islamabad,Housing Society,NUST H-12,Block B,Water leakage near Block B; pipe burst has affected 35 residents for 14 days.,35,2026-08-20T14:00:00+00:00
+Demo Reporter 062,demo062@example.org,Karachi,University,Gulshan-e-Iqbal,Main Road,No water supply in Main Road since yesterday; families cannot use the taps.,5,2026-08-13T15:00:00+00:00
+Demo Reporter 063,demo063@example.org,Multan,Hospital,Central Area,Gate 2,Power outage and sparking wire reported outside Gate 2 for 16 days.,6,2026-08-06T16:00:00+00:00
+Demo Reporter 064,demo064@example.org,Sialkot,University,Central Area,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,7,2026-07-30T08:00:00+00:00
+Demo Reporter 065,demo065@example.org,Lahore,Public Area,Johar Town,Civic Centre,Garbage collection has stopped near Civic Centre; waste is creating a bad smell.,9,2026-08-24T09:00:00+00:00
+Demo Reporter 066,demo066@example.org,Peshawar,Housing Society,University Town,Campus East,Broken gate and unsafe access reported at Campus East; residents request a guard.,1,2026-08-17T10:00:00+00:00
+Demo Reporter 067,demo067@example.org,Gujranwala,University,Central Area,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,2,2026-08-10T11:00:00+00:00
+Demo Reporter 068,demo068@example.org,Rawalpindi,Hospital,Bahria Town,Main Road,Internet outage and network down across Main Road; online services are unavailable.,3,2026-08-03T12:00:00+00:00
+Demo Reporter 069,demo069@example.org,Faisalabad,Office,Central Area,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,53,2026-07-27T13:00:00+00:00
+Demo Reporter 070,demo070@example.org,Quetta,Public Area,Central Area,Sector 7,Classroom damage at Sector 7 is affecting 5 students and teachers.,5,2026-08-21T14:00:00+00:00
+Demo Reporter 071,demo071@example.org,Islamabad,University,NUST H-12,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,6,2026-08-14T15:00:00+00:00
+Demo Reporter 072,demo072@example.org,Karachi,University,Gulshan-e-Iqbal,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,7,2026-08-07T16:00:00+00:00
+Demo Reporter 073,demo073@example.org,Multan,Hospital,Central Area,Block B,Water leakage near Block B; pipe burst has affected 27 residents for 10 days.,27,2026-07-31T08:00:00+00:00
+Demo Reporter 074,demo074@example.org,Sialkot,Office,Central Area,Main Road,No water supply in Main Road since yesterday; families cannot use the taps.,1,2026-07-24T09:00:00+00:00
+Demo Reporter 075,demo075@example.org,Lahore,Public Area,Johar Town,Gate 2,Power outage and sparking wire reported outside Gate 2 for 12 days.,2,2026-08-18T10:00:00+00:00
+Demo Reporter 076,demo076@example.org,Peshawar,Housing Society,University Town,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,3,2026-08-11T11:00:00+00:00
+Demo Reporter 077,demo077@example.org,Gujranwala,University,Central Area,Civic Centre,Garbage collection has stopped near Civic Centre; waste is creating a bad smell.,71,2026-08-04T12:00:00+00:00
+Demo Reporter 078,demo078@example.org,Rawalpindi,University,Bahria Town,Campus East,Broken gate and unsafe access reported at Campus East; residents request a guard.,5,2026-07-28T13:00:00+00:00
+Demo Reporter 079,demo079@example.org,Faisalabad,Office,Central Area,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,6,2026-08-22T14:00:00+00:00
+Demo Reporter 080,demo080@example.org,Quetta,Public Area,Central Area,Main Road,Internet outage and network down across Main Road; online services are unavailable.,7,2026-08-15T15:00:00+00:00
+Demo Reporter 081,demo081@example.org,Islamabad,Housing Society,NUST H-12,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,45,2026-08-08T16:00:00+00:00
+Demo Reporter 082,demo082@example.org,Karachi,University,Gulshan-e-Iqbal,Sector 7,Classroom damage at Sector 7 is affecting 1 students and teachers.,1,2026-08-01T08:00:00+00:00
+Demo Reporter 083,demo083@example.org,Multan,Hospital,Central Area,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,2,2026-07-25T09:00:00+00:00
+Demo Reporter 084,demo084@example.org,Sialkot,Office,Central Area,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,3,2026-08-19T10:00:00+00:00
+Demo Reporter 085,demo085@example.org,Lahore,University,Johar Town,Block B,Water leakage near Block B; pipe burst has affected 19 residents for 6 days.,19,2026-08-12T11:00:00+00:00
+Demo Reporter 086,demo086@example.org,Peshawar,Housing Society,University Town,Main Road,No water supply in Main Road since yesterday; families cannot use the taps.,5,2026-08-05T12:00:00+00:00
+Demo Reporter 087,demo087@example.org,Gujranwala,University,Central Area,Gate 2,Power outage and sparking wire reported outside Gate 2 for 8 days.,6,2026-07-29T13:00:00+00:00
+Demo Reporter 088,demo088@example.org,Rawalpindi,Hospital,Bahria Town,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,7,2026-08-23T14:00:00+00:00
+Demo Reporter 089,demo089@example.org,Faisalabad,Office,Central Area,Civic Centre,Garbage collection has stopped near Civic Centre; waste is creating a bad smell.,63,2026-08-16T15:00:00+00:00
+Demo Reporter 090,demo090@example.org,Quetta,Public Area,Central Area,Campus East,Broken gate and unsafe access reported at Campus East; residents request a guard.,1,2026-08-09T16:00:00+00:00
+Demo Reporter 091,demo091@example.org,Islamabad,Housing Society,NUST H-12,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,2,2026-08-02T08:00:00+00:00
+Demo Reporter 092,demo092@example.org,Karachi,University,Gulshan-e-Iqbal,Main Road,Internet outage and network down across Main Road; online services are unavailable.,3,2026-07-26T09:00:00+00:00
+Demo Reporter 093,demo093@example.org,Multan,Hospital,Central Area,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,37,2026-08-20T10:00:00+00:00
+Demo Reporter 094,demo094@example.org,Sialkot,Office,Central Area,Sector 7,Classroom damage at Sector 7 is affecting 5 students and teachers.,5,2026-08-13T11:00:00+00:00
+Demo Reporter 095,demo095@example.org,Lahore,Public Area,Johar Town,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,6,2026-08-06T12:00:00+00:00
+Demo Reporter 096,demo096@example.org,Peshawar,Housing Society,University Town,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,7,2026-07-30T13:00:00+00:00
+Demo Reporter 097,demo097@example.org,Gujranwala,University,Central Area,Block B,Water leakage near Block B; pipe burst has affected 11 residents for 2 days.,11,2026-08-24T14:00:00+00:00
+Demo Reporter 098,demo098@example.org,Rawalpindi,Hospital,Bahria Town,Main Road,No water supply in Main Road since yesterday; families cannot use the taps.,1,2026-08-17T15:00:00+00:00
+Demo Reporter 099,demo099@example.org,Faisalabad,University,Central Area,Gate 2,Power outage and sparking wire reported outside Gate 2 for 4 days.,2,2026-08-10T16:00:00+00:00
+Demo Reporter 100,demo100@example.org,Quetta,Public Area,Central Area,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,3,2026-08-03T08:00:00+00:00
+Demo Reporter 101,demo101@example.org,Islamabad,Housing Society,NUST H-12,Civic Centre,Garbage collection has stopped near Civic Centre; waste is creating a bad smell.,55,2026-07-27T09:00:00+00:00
+Demo Reporter 102,demo102@example.org,Karachi,University,Gulshan-e-Iqbal,Campus East,Broken gate and unsafe access reported at Campus East; residents request a guard.,5,2026-08-21T10:00:00+00:00
+Demo Reporter 103,demo103@example.org,Multan,Hospital,Central Area,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,6,2026-08-14T11:00:00+00:00
+Demo Reporter 104,demo104@example.org,Sialkot,Office,Central Area,Main Road,Internet outage and network down across Main Road; online services are unavailable.,7,2026-08-07T12:00:00+00:00
+Demo Reporter 105,demo105@example.org,Lahore,Public Area,Johar Town,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,29,2026-07-31T13:00:00+00:00
+Demo Reporter 106,demo106@example.org,Peshawar,University,University Town,Sector 7,Classroom damage at Sector 7 is affecting 1 students and teachers.,1,2026-07-24T14:00:00+00:00
+Demo Reporter 107,demo107@example.org,Gujranwala,University,Central Area,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,2,2026-08-18T15:00:00+00:00
+Demo Reporter 108,demo108@example.org,Rawalpindi,Hospital,Bahria Town,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,3,2026-08-11T16:00:00+00:00
+Demo Reporter 109,demo109@example.org,Faisalabad,Office,Central Area,Block B,Water leakage near Block B; pipe burst has affected 73 residents for 14 days.,73,2026-08-04T08:00:00+00:00
+Demo Reporter 110,demo110@example.org,Quetta,Public Area,Central Area,Main Road,No water supply in Main Road since yesterday; families cannot use the taps.,5,2026-07-28T09:00:00+00:00
+Demo Reporter 111,demo111@example.org,Islamabad,Housing Society,NUST H-12,Gate 2,Power outage and sparking wire reported outside Gate 2 for 16 days.,6,2026-08-22T10:00:00+00:00
+Demo Reporter 112,demo112@example.org,Karachi,University,Gulshan-e-Iqbal,Sector 7,Large potholes and broken road surface on the route beside Sector 7.,7,2026-08-15T11:00:00+00:00
+Demo Reporter 113,demo113@example.org,Multan,University,Central Area,Civic Centre,Garbage collection has stopped near Civic Centre; waste is creating a bad smell.,47,2026-08-08T12:00:00+00:00
+Demo Reporter 114,demo114@example.org,Sialkot,Office,Central Area,Campus East,Broken gate and unsafe access reported at Campus East; residents request a guard.,1,2026-08-01T13:00:00+00:00
+Demo Reporter 115,demo115@example.org,Lahore,Public Area,Johar Town,Block B,Bus delay and parking obstruction are disrupting commuters near Block B.,2,2026-07-25T14:00:00+00:00
+Demo Reporter 116,demo116@example.org,Peshawar,Housing Society,University Town,Main Road,Internet outage and network down across Main Road; online services are unavailable.,3,2026-08-19T15:00:00+00:00
+Demo Reporter 117,demo117@example.org,Gujranwala,University,Central Area,Gate 2,Medicine shortage reported at Gate 2; patients are waiting for essential supplies.,21,2026-08-12T16:00:00+00:00
+Demo Reporter 118,demo118@example.org,Rawalpindi,Hospital,Bahria Town,Sector 7,Classroom damage at Sector 7 is affecting 5 students and teachers.,5,2026-08-05T08:00:00+00:00
+Demo Reporter 119,demo119@example.org,Faisalabad,Office,Central Area,Civic Centre,Smoke pollution and dust observed near Civic Centre; air quality is uncomfortable.,6,2026-07-29T09:00:00+00:00
+Demo Reporter 120,demo120@example.org,Quetta,University,Central Area,Campus East,Lift stuck in the building at Campus East; maintenance team assistance is needed.,7,2026-08-23T10:00:00+00:00

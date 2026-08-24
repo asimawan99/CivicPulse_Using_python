@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit report | CivicPulse</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-frame">
+    <aside class="sidebar">
+      <div class="brand-block"><a class="brand-link" href="/index.html"><img class="brand-logo" src="/logo.svg" alt="CivicPulse"></a></div>
+      <div class="sidebar-rule"></div>
+      <p class="sidebar-label">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Dashboard sections">
+        <a class="nav-item" href="/index.html"><span class="nav-index">01</span>Overview</a>
+        <a class="nav-item" href="/complaints.html"><span class="nav-index">02</span>Complaints</a>
+        <a class="nav-item" href="/incidents.html"><span class="nav-index">03</span>Incidents</a>
+        <a class="nav-item" href="/warnings.html"><span class="nav-index">04</span>Warnings</a>
+        <a class="nav-item active" href="/submit.html"><span class="nav-index">05</span>Submit report</a>
+      </nav>
+      <div class="sidebar-bottom"><p class="sidebar-label">ABOUT THIS DESK</p><p class="sidebar-note">A local working record of community reports, grouped for practical follow-up across Pakistan.</p><div class="local-status"><span class="status-dot"></span><span>Local SQLite database</span></div></div>
+    </aside>
+    <div class="workspace">
+      <header class="utility-bar"><div class="breadcrumb"><span>CIVICPULSE</span><b>/</b><strong>Submit report</strong></div><div class="utility-actions"><span class="last-updated">Pakistan community records</span><button class="refresh-button" id="refreshButton">Refresh</button></div></header>
+      <main class="main-content">
+        <section class="page-heading"><div><p class="section-kicker">COMMUNITY INTAKE</p><h1>Submit a report</h1><p class="heading-copy">Give the operations desk enough context to route the issue properly. A report is analyzed as soon as it is saved.</p></div><div class="heading-note"><span class="note-line"></span><div><strong>One report, one clear location.</strong><p>Select the city first, then name the society, campus, institution, or public place.</p></div></div></section>
+        <div class="report-layout">
+          <section class="panel report-form-card">
+            <div class="form-intro"><div><p class="section-kicker">REPORT DETAILS</p><h2>Tell us what needs attention</h2></div><span class="required-note">* required</span></div>
+            <div class="form-steps"><span class="form-step active"><b>01</b>Place</span><span class="step-line"></span><span class="form-step"><b>02</b>Problem</span><span class="step-line"></span><span class="form-step"><b>03</b>Review</span></div>
+            <form id="complaintForm">
+              <div class="form-section"><p class="form-section-title">Where is it?</p><div class="form-grid"><label>City *<select name="city" id="submitCity" required><option value="">Select a Pakistan city</option></select></label><label>Place type *<select name="place_type" id="submitPlaceType" required><option value="">Select place type</option></select></label><label>Society / institution / place name<input name="place_name" maxlength="160" placeholder="e.g. NUST H-12, Bahria Town"></label><label>Specific location *<input name="location" maxlength="160" required placeholder="e.g. Block B, Gate 2, Main Road"></label></div></div>
+              <div class="form-section"><p class="form-section-title">What happened?</p><label>Complaint description *<textarea name="description" maxlength="2000" rows="6" required placeholder="Describe the issue, when it started, and who is affected."></textarea></label><div class="form-grid single-row"><label>People affected<input name="affected_people" type="number" min="0" max="1000000" value="0"></label></div></div>
+              <div class="form-section"><p class="form-section-title">Contact for follow-up</p><div class="form-grid"><label>Your name *<input name="name" maxlength="100" required></label><label>Email *<input name="email" type="email" maxlength="160" required></label></div></div>
+              <button class="primary-button submit-button" type="submit">Analyze and save report</button><p class="form-message" id="formMessage"></p>
+            </form>
+            <div class="result-box hidden" id="submissionResult"></div>
+          </section>
+          <aside class="report-guide">
+            <div class="guide-card"><p class="section-kicker">GOOD REPORTS ARE SPECIFIC</p><h2>What to include</h2><ul class="guide-list"><li><b>Place</b><span>City, society, campus, building, gate, road, or landmark.</span></li><li><b>Time</b><span>Say whether it started today, yesterday, or several days ago.</span></li><li><b>Impact</b><span>Estimate how many people, students, patients, or residents are affected.</span></li><li><b>Evidence</b><span>Describe what you can see without sharing sensitive personal information.</span></li></ul></div>
+            <div class="guide-card example-card"><p class="section-kicker">EXAMPLE</p><p>“Water leakage near Block B in Bahria Town Lahore has continued for three days and is affecting 20 residents.”</p><span>Clear place · clear duration · clear impact</span></div>
+            <div class="guide-card scoring-card"><p class="section-kicker">AFTER YOU SAVE</p><h3>The desk will calculate</h3><p>Category, severity, priority, urgency, department, similar reports, related incident, and possible early-warning activity.</p></div>
+          </aside>
+        </div>
+      </main>
+      <footer class="footer"><span>CivicPulse v1.1</span><span>Pakistan civic desk · Explainable rules · Local SQLite storage</span></footer>
+    </div>
+  </div>
+  <div class="modal hidden" id="detailModal"><div class="modal-card detail-card"><button class="close-button" data-close="detailModal" aria-label="Close">×</button><div id="detailContent"></div></div></div>
+  <script src="/app.js"></script>
+</body>
+</html>
